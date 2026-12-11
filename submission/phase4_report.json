@@ -1,0 +1,27 @@
+{
+  "phase": "4",
+  "chat_url": "https://chat-z7gjoel5ja-uc.a.run.app",
+  "ui_url": "https://storage.googleapis.com/eurecom-cloud-project-eurecomgpt/index.html",
+  "before": {
+    "session_id": "grade-1c0e79",
+    "chat_replies": 3,
+    "instance": "e5546767",
+    "store": "memory",
+    "history_status": 200,
+    "message_count": 6
+  },
+  "sample": {
+    "question": "love and death",
+    "reply": " ba time wife thou hand.\n\nYORK:\nFor my lord, unncle the is all of cricks, if you",
+    "retrieved": [
+      45,
+      26,
+      33
+    ]
+  },
+  "after": {
+    "instance": "cc5d7105",
+    "history_status": 404,
+    "message_count": 0
+  }
+}
